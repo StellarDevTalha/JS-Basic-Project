@@ -3,9 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>JavaScript Counter</title>
+    <link rel="stylesheet" href="Style.css">
 </head>
 <body>
-    
+    <div class="container">
+        <h1>Easy Counter</h1>
+            <!-- Display -->
+        <div class="number" id="numberDisplay">0</div>
+
+            <!-- Buttons -->
+             <div class="buttons">
+                <button class="minus" id="minusBtn">-</button>
+                <button class="reset" id="resetBtn">Reset</button>
+                <button class="plus" id="plusBtn">+</button>
+             </div>
+
+             <div class="explanation">
+                <h3>How This Works:</h3>
+                <p><strong>1. We store the current number</strong></p>
+                <div class="code-example">let currentNumber=0;</div>
+
+                <p><strong>2. When you click + button:</strong></p>
+                <div class="code-example">currentNumber = currentNumber + 1;</div>
+
+                  <p><strong>3. When you click - button:</strong></p>
+            <div class="code-example">currentNumber = currentNumber - 1;</div>
+            
+            <p><strong>4. When you click Reset:</strong></p>
+            <div class="code-example">currentNumber = 0;</div>
+            
+            <p><strong>5. We show the new number on screen:</strong></p>
+            <div class="code-example">numberDisplay.textContent = currentNumber;</div>
+             </div>
+    </div>
 </body>
 </html>
