@@ -18,5 +18,20 @@ const plusBtn =document.getElementById('plusBtn');
 });
 
 // Step 4: Make the reset button work
-currentNumber = 0;
+resetBtn.addEventListener('click', function(){
+     // When clicked: set number back to 0
+    currentNumber = 0;
+    // Show the new number
+    numberDisplay.textContent = currentNumber;
+
+
+});
+
+// Step 5: Make the plus button work
+    plusBtn.addEventListener('click', function() {
+        // When clicked: current number plus 1
+        currentNumber = currentNumber + 1;
+        // Show the new number
+        numberDisplay.textContent = currentNumber;
+});
 
