@@ -64,3 +64,43 @@ button{
      margin: 10px 0;
      background: #2d3748;
     }
+    .container {
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.number {
+    font-size: 15vw;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    flex: 1;
+    min-width: 100px;
+    max-width: 150px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 10px;
+    }
+    
+    .number {
+        font-size: 20vw;
+    }
+    
+    button {
+        min-width: 80px;
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}
